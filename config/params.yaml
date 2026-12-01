@@ -1,0 +1,5 @@
+missao_pois:
+  ros__parameters:
+    use_sim_time: true
+    periodo_s: 15.0        # enunciado: um POI novo a cada 15 s
+    raio_chegada: 0.30     # m: distancia para considerar que chegou no POI
